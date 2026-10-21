@@ -1,0 +1,4627 @@
+Config: /home/cms-jovyan/SIDM-anderson/SIDM/sidm/configs/selections.yaml
+Configured cut labels; inheritance expanded, order and repeats preserved.
+
+=== ljsource_cuts ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+
+=== gen_level_cuts ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+
+=== trigger ===
+  Event cuts [evt_cuts]
+    1. pass triggers
+
+=== pv_cuts ===
+  Event cuts [evt_cuts]
+    1. PV filter
+
+=== baseNoLjNoLjsource ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+
+=== baseNoLj ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+
+=== base_ljObjCut ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    mu_ljs:
+      1. Mu >= 2
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+
+=== base_ljDisplacementIso ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    mu_ljs:
+      1. Mu >= 2
+      2. mu_lj_iso < 0.1
+      3. displaced
+    egm_ljs:
+      1. egm_lj_iso < 0.2
+      2. displaced
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+
+=== base ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    mu_ljs:
+      1. Mu >= 2
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+    3. >=2 LJs
+    4. >=2 muons (pf or dsa) pT > 26 GeV
+
+=== 4mu ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    mu_ljs:
+      1. Mu >= 2
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+    3. >=2 LJs
+    4. >=2 muons (pf or dsa) pT > 26 GeV
+    5. 4mu
+
+=== 2mu2e ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    mu_ljs:
+      1. Mu >= 2
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+    3. >=2 LJs
+    4. >=2 muons (pf or dsa) pT > 26 GeV
+    5. 2mu2e
+
+=== base_sr ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    mu_ljs:
+      1. Mu >= 2
+      2. mu_lj_iso < 0.1
+      3. displaced
+    egm_ljs:
+      1. egm_lj_iso < 0.2
+      2. displaced
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+    3. >=2 LJs
+    4. >=2 muons (pf or dsa) pT > 26 GeV
+    5. LJ-LJ dPhi > 2
+
+=== 4mu_sr ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    mu_ljs:
+      1. Mu >= 2
+      2. mu_lj_iso < 0.1
+      3. displaced
+    egm_ljs:
+      1. egm_lj_iso < 0.2
+      2. displaced
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+    3. >=2 LJs
+    4. >=2 muons (pf or dsa) pT > 26 GeV
+    5. LJ-LJ dPhi > 2
+    6. 4mu
+
+=== 2mu2e_sr ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    mu_ljs:
+      1. Mu >= 2
+      2. mu_lj_iso < 0.1
+      3. displaced
+    egm_ljs:
+      1. egm_lj_iso < 0.2
+      2. displaced
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+    3. >=2 LJs
+    4. >=2 muons (pf or dsa) pT > 26 GeV
+    5. LJ-LJ dPhi > 2
+    6. 2mu2e
+
+=== base_noMuPtCut ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    mu_ljs:
+      1. Mu >= 2
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+    3. >=2 LJs
+
+=== 4mu_noMuPtCut ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    mu_ljs:
+      1. Mu >= 2
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+    3. >=2 LJs
+    4. 4mu
+
+=== 2mu2e_noMuPtCut ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    mu_ljs:
+      1. Mu >= 2
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+    3. >=2 LJs
+    4. 2mu2e
+
+=== trigger_muPtCut ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    (none)
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. >=2 muons (pf or dsa) pT > 26 GeV
+
+=== trigger_muPtCut_muID ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. >=2 muons (pf or dsa) pT > 26 GeV
+
+=== ljsource_cuts_chargeCC ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all + charge
+
+=== ljsource_cuts_barrel ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    electrons:
+      1. pT > 10 GeV
+      2. barrel
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. barrel
+    photons:
+      1. pT > 20 GeV
+      2. barrel
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. barrel
+      3. displaced ID
+      4. all
+
+=== ljsource_cuts_endcap ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    electrons:
+      1. pT > 10 GeV
+      2. endcap
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. endcap
+    photons:
+      1. pT > 20 GeV
+      2. endcap
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. endcap
+      3. displaced ID
+      4. all
+
+=== gen_leptons_final ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+  Event cuts [evt_cuts]
+    1. PV filter
+
+=== gen_leptons_born ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 23
+    genEs:
+      1. status 23
+  Event cuts [evt_cuts]
+    1. PV filter
+
+=== baseNoLjNoLjsource_noTrigger ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+  Event cuts [evt_cuts]
+    1. PV filter
+
+=== baseNoLj_noTrigger ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  Event cuts [evt_cuts]
+    1. PV filter
+
+=== baseNoLj_egLj ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    egm_ljs:
+      1. egLj
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+
+=== 2mu_2LJ_CC ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. |eta| < 2.4
+      2. pT > 30 GeV
+      3. 2muLj
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+    3. >=2 LJs
+
+=== 2mu_2LJ_CC_charge ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all + charge
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. |eta| < 2.4
+      2. pT > 30 GeV
+      3. 2muLj
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+    3. >=2 LJs
+
+=== 2LJ_CC ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. |eta| < 2.4
+      2. pT > 30 GeV
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+    3. >=2 LJs
+
+=== 2LJ_CC_charge ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all + charge
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. |eta| < 2.4
+      2. pT > 30 GeV
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+    3. >=2 LJs
+
+=== base_ljObjCut_pixelHits_as_ljSource ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+      4. trkNumPixelHits <= 2
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    mu_ljs:
+      1. Mu >= 2
+      2. mu_lj_iso < 0.1
+    egm_ljs:
+      1. egm_lj_iso < 0.2
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+
+=== base_ljObjCut_pixelHits_as_lj_cut ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    mu_ljs:
+      1. Mu >= 2
+      2. mu_lj_iso < 0.1
+      3. pf_pixelhits <= 2
+    egm_ljs:
+      1. egm_lj_iso < 0.2
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+
+=== base_ljObjCut_0e_lostHits ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. looseID
+      4. missing_hits == 0
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    mu_ljs:
+      1. Mu >= 2
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+
+=== base_ljObjCut_1e_lostHits ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. looseID
+      4. missing_hits == 1
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    mu_ljs:
+      1. Mu >= 2
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+
+=== base_ljObjCut_ljIso ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    mu_ljs:
+      1. Mu >= 2
+      2. mu_lj_iso < 0.1
+    egm_ljs:
+      1. egm_lj_iso < 0.2
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+
+=== base_ljObjCut_ljIso_2lj ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    mu_ljs:
+      1. Mu >= 2
+      2. mu_lj_iso < 0.1
+    egm_ljs:
+      1. egm_lj_iso < 0.2
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+    3. >=1 egm_ljs
+    4. >=1 mu_ljs
+
+=== base_ljObjCut_ljIso_2lj_barrel ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    electrons:
+      1. pT > 10 GeV
+      2. barrel
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. barrel
+    photons:
+      1. pT > 20 GeV
+      2. barrel
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. barrel
+      3. displaced ID
+      4. all
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. barrel
+    mu_ljs:
+      1. Mu >= 2
+      2. mu_lj_iso < 0.1
+    egm_ljs:
+      1. egm_lj_iso < 0.2
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+    3. >=1 egm_ljs
+    4. >=1 mu_ljs
+
+=== base_ljObjCut_ljIso_2lj_endcap ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    electrons:
+      1. pT > 10 GeV
+      2. endcap
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. endcap
+    photons:
+      1. pT > 20 GeV
+      2. endcap
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. endcap
+      3. displaced ID
+      4. all
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. endcap
+    mu_ljs:
+      1. Mu >= 2
+      2. mu_lj_iso < 0.1
+    egm_ljs:
+      1. egm_lj_iso < 0.2
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+    3. >=1 egm_ljs
+    4. >=1 mu_ljs
+
+=== base_ljObjCut_ljIso_2pf ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    mu_ljs:
+      1. Mu >= 2
+      2. pfMuLj
+      3. mu_lj_iso < 0.1
+    egm_ljs:
+      1. egm_lj_iso < 0.2
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+
+=== base_ljObjCut_ljIso_2pf_2lj ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    mu_ljs:
+      1. Mu >= 2
+      2. pfMuLj
+      3. mu_lj_iso < 0.1
+    egm_ljs:
+      1. egm_lj_iso < 0.2
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+    3. >=1 egm_ljs
+    4. >=1 mu_ljs
+
+=== base_ljObjCut_ljIso_1dsa_2lj ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    mu_ljs:
+      1. Mu >= 2
+      2. 1dsaMuLj
+      3. mu_lj_iso < 0.1
+    egm_ljs:
+      1. egm_lj_iso < 0.2
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+    3. >=1 egm_ljs
+    4. >=1 mu_ljs
+
+=== base_ljObjCut_ljIso_1pf_1dsa_2lj ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    mu_ljs:
+      1. Mu >= 2
+      2. pf_dsa_muLj
+      3. mu_lj_iso < 0.1
+    egm_ljs:
+      1. egm_lj_iso < 0.2
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+    3. >=1 egm_ljs
+    4. >=1 mu_ljs
+
+=== base_ljObjCut_ljIso_2dsa ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    mu_ljs:
+      1. Mu >= 2
+      2. dsaMuLj
+      3. mu_lj_iso < 0.1
+    egm_ljs:
+      1. egm_lj_iso < 0.2
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+
+=== base_ljObjCut_ljIso0p1_2dsa_2lj ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    mu_ljs:
+      1. Mu >= 2
+      2. dsaMuLj
+      3. mu_lj_iso < 0.1
+    egm_ljs:
+      1. egm_lj_iso < 0.2
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+    3. >=1 egm_ljs
+    4. >=1 mu_ljs
+
+=== base_ljObjCut_ljIso0p1_dxy ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+      4. dxy >= 0.05
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+      4. dxy >= 0.008
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+      3. lj_iso < 0.1
+    mu_ljs:
+      1. Mu >= 2
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+
+=== base_ljObjCut_ljIso0p2 ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+      3. lj_iso < 0.2
+    mu_ljs:
+      1. Mu >= 2
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+
+=== matchedLj ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+      3. dR(LJ, A) < 0.2
+    mu_ljs:
+      1. Mu >= 2
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+    3. >=2 LJs
+    4. >=2 muons (pf or dsa) pT > 26 GeV
+    5. >=2 matched As
+
+=== 4mu_matchedLj ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+      3. dR(LJ, A) < 0.2
+    mu_ljs:
+      1. Mu >= 2
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+    3. >=2 LJs
+    4. >=2 muons (pf or dsa) pT > 26 GeV
+    5. >=2 matched As
+    6. 4mu
+
+=== 2mu2e_matchedLj ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+      3. dR(LJ, A) < 0.2
+    mu_ljs:
+      1. Mu >= 2
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+    3. >=2 LJs
+    4. >=2 muons (pf or dsa) pT > 26 GeV
+    5. >=2 matched As
+    6. 2mu2e
+
+=== matched_leptons ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    electrons:
+      1. dR(e, A) < 0.5
+    muons:
+      1. dR(mu, A) < 0.5
+    photons:
+      1. dR(gm, A) < 0.5
+    dsaMuons:
+      1. dR(mu, A) < 0.5
+
+=== matched_ljsource_leptons ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+      4. dR(e, A) < 0.5
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+      4. dR(mu, A) < 0.5
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+      6. dR(gm, A) < 0.5
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+      5. dR(mu, A) < 0.5
+
+=== baseNoLjNoLjsource_matchedLeptons ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. dR(e, A) < 0.5
+    muons:
+      1. dR(mu, A) < 0.5
+    photons:
+      1. dR(gm, A) < 0.5
+    dsaMuons:
+      1. dR(mu, A) < 0.5
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+
+=== baseNoLj_matchedLeptons ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+      4. dR(e, A) < 0.5
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+      4. dR(mu, A) < 0.5
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+      6. dR(gm, A) < 0.5
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+      5. dR(mu, A) < 0.5
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+
+=== base_egmLj_eLj ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    mu_ljs:
+      1. Mu >= 2
+    egm_ljs:
+      1. eLj
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+    3. >=2 LJs
+    4. >=2 muons (pf or dsa) pT > 26 GeV
+
+=== base_egmLj_gLj ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    mu_ljs:
+      1. Mu >= 2
+    egm_ljs:
+      1. gLj
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+    3. >=2 LJs
+    4. >=2 muons (pf or dsa) pT > 26 GeV
+
+=== base_egmLj_egLj ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    mu_ljs:
+      1. Mu >= 2
+    egm_ljs:
+      1. egLj
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+    3. >=2 LJs
+    4. >=2 muons (pf or dsa) pT > 26 GeV
+
+=== baseNoLj_promptA ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+    genAs:
+      1. lxy < 10 cm
+    genAs_toE:
+      1. lxy < 10 cm
+    genAs_toMu:
+      1. lxy < 10 cm
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+
+=== baseNoLj_displacedA ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+    genAs:
+      1. 10 cm <= lxy < 100 cm
+    genAs_toE:
+      1. 10 cm <= lxy < 100 cm
+    genAs_toMu:
+      1. 10 cm <= lxy < 100 cm
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+
+=== baseNoLj_veryDisplacedA ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+    genAs:
+      1. lxy >= 100 cm
+    genAs_toE:
+      1. lxy >= 100 cm
+    genAs_toMu:
+      1. lxy >= 100 cm
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+
+=== baseNoLj_noLoose ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+    3. PV filter
+
+=== baseNoLj_noPixelSeed ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. eta
+      3. looseID
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+    3. PV filter
+
+=== baseNoLj_noLoose_barrel ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. barrel
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. barrel
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+
+=== baseNoLj_barrel ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. looseID
+      3. barrel
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. barrel
+      3. looseID
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+
+=== baseNoLj_barrel_sieie ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. barrel
+      3. barrel_sieie
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. barrel
+      3. barrel_sieie
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+
+=== baseNoLj_barrel_hoe ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. barrel
+      3. barrel_hoe
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. barrel
+      3. barrel_hoe
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+
+=== baseNoLj_barrel_iso ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. barrel
+      3. barrel_iso
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+
+=== baseNoLj_barrel_eInvMinusPInv ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. barrel
+      3. barrel_eInvMinusPInv
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+
+=== baseNoLj_barrel_lostHists ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. barrel
+      3. lostHits
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+
+=== baseNoLj_barrel_convVeto ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. barrel
+      3. convVeto
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+
+=== baseNoLj_endcap ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. endcap
+      3. looseID
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+
+=== baseNoLj_endcap_sieie ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. endcap
+      3. endcap_sieie
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+
+=== baseNoLj_endcap_hoe ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. endcap
+      3. endcap_hoe
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+
+=== baseNoLj_endcap_iso ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. endcap
+      3. endcap_iso
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+
+=== baseNoLj_endcap_eInvMinusPInv ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. endcap
+      3. endcap_eInvMinusPInv
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+
+=== baseNoLj_endcap_lostHists ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. endcap
+      3. lostHits
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+
+=== baseNoLj_endcap_convVeto ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. endcap
+      3. convVeto
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+
+=== barrelE ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    electrons:
+      1. |eta| < 1.479
+  Event cuts [evt_cuts]
+    1. Keep all evts
+
+=== barrelE_matched ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    electrons:
+      1. |eta| < 1.479
+      2. dR(e, A) < 0.5
+  Event cuts [evt_cuts]
+    1. Keep all evts
+
+=== endcapE ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    electrons:
+      1. 1.479 < |eta| < 2.4
+  Event cuts [evt_cuts]
+    1. Keep all evts
+
+=== endcapE_matched ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    electrons:
+      1. 1.479 < |eta| < 2.4
+      2. dR(e, A) < 0.5
+  Event cuts [evt_cuts]
+    1. Keep all evts
+
+=== looseBarrelE ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    electrons:
+      1. |eta| < 1.479
+      2. pT > 10 GeV
+      3. looseID
+  Event cuts [evt_cuts]
+    1. Keep all evts
+
+=== looseBarrelE_matched ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    electrons:
+      1. |eta| < 1.479
+      2. pT > 10 GeV
+      3. looseID
+      4. dR(e, A) < 0.5
+  Event cuts [evt_cuts]
+    1. Keep all evts
+
+=== looseEndcapE ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    electrons:
+      1. 1.479 < |eta| < 2.4
+      2. pT > 10 GeV
+      3. looseID
+  Event cuts [evt_cuts]
+    1. Keep all evts
+
+=== looseEndcapE_matched ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    electrons:
+      1. 1.479 < |eta| < 2.4
+      2. pT > 10 GeV
+      3. looseID
+      4. dR(e, A) < 0.5
+  Event cuts [evt_cuts]
+    1. Keep all evts
+
+=== baseNoLj_A_ee_matched_lj ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    genAs_toE:
+      1. dR(A, LJ) < 0.4
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+    3. genAs_toE_matched_egmLj
+
+=== baseNoLj_A_ee_highPtA_lowLxyA ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+    genAs_toE:
+      1. pT > 30 GeV
+      2. lxy <= 150 cm
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+    3. genAs_toE
+
+=== baseNoLj_A_ee_matched_lj_highPT_lowLxyA ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+    genAs_toE:
+      1. pT > 30 GeV
+      2. lxy <= 150 cm
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    genAs_toE:
+      1. dR(A, LJ) < 0.4
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+    3. genAs_toE_matched_egmLj
+
+=== baseNoLj_A_ee_matched_lj_highPT_lowLxyA_iso ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+    genAs_toE:
+      1. pT > 30 GeV
+      2. lxy <= 150 cm
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    genAs_toE:
+      1. dR(A, LJ) < 0.4
+    egm_ljs:
+      1. egm_lj_iso < 0.2
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+    3. genAs_toE_matched_egmLj
+
+=== baseNoLj_A_ee_matched_lj_highPT_lowLxyA_iso_disp ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+    genAs_toE:
+      1. pT > 30 GeV
+      2. lxy <= 150 cm
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    genAs_toE:
+      1. dR(A, LJ) < 0.4
+    egm_ljs:
+      1. egm_lj_iso < 0.2
+      2. displaced
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+    3. genAs_toE_matched_egmLj
+
+=== baseNoLj_A_ee_highPtA ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+    genAs_toE:
+      1. pT > 30 GeV
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+    3. genAs_toE
+
+=== baseNoLj_A_ee_matched_lj_highPT ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+    genAs_toE:
+      1. pT > 30 GeV
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    genAs_toE:
+      1. dR(A, LJ) < 0.4
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+    3. genAs_toE_matched_egmLj
+
+=== baseNoLj_A_ee_lowLxyA ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+    genAs_toE:
+      1. lxy <= 150 cm
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+    3. genAs_toE
+
+=== baseNoLj_A_ee_matched_lj_lowLxyA ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+    genAs_toE:
+      1. lxy <= 150 cm
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    genAs_toE:
+      1. dR(A, LJ) < 0.4
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+    3. genAs_toE_matched_egmLj
+
+=== baseNoLj_A_ee_matched_lj_lowLxyA_iso ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+    genAs_toE:
+      1. lxy <= 150 cm
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    genAs_toE:
+      1. dR(A, LJ) < 0.4
+    egm_ljs:
+      1. egm_lj_iso < 0.2
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+    3. genAs_toE_matched_egmLj
+
+=== baseNoLj_A_ee_matched_lj_lowLxyA_iso_disp ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+    genAs_toE:
+      1. lxy <= 150 cm
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    genAs_toE:
+      1. dR(A, LJ) < 0.4
+    egm_ljs:
+      1. egm_lj_iso < 0.2
+      2. displaced
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+    3. genAs_toE_matched_egmLj
+
+=== baseNoLj_A_ee_matched_elj_highPT_lowLxyA ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+    genAs_toE:
+      1. pT > 30 GeV
+      2. lxy <= 150 cm
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    genAs_toE:
+      1. dR(A, LJ) < 0.4
+    egm_ljs:
+      1. eLj
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+    3. genAs_toE_matched_egmLj
+
+=== baseNoLj_A_ee_matched_1elj_highPT_lowLxyA ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+    genAs_toE:
+      1. pT > 30 GeV
+      2. lxy <= 150 cm
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    genAs_toE:
+      1. dR(A, LJ) < 0.4
+    egm_ljs:
+      1. 1eLj
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+    3. genAs_toE_matched_egmLj
+
+=== baseNoLj_A_ee_matched_2elj_highPT_lowLxyA ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+    genAs_toE:
+      1. pT > 30 GeV
+      2. lxy <= 150 cm
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    genAs_toE:
+      1. dR(A, LJ) < 0.4
+    egm_ljs:
+      1. 2eLj
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+    3. genAs_toE_matched_egmLj
+
+=== baseNoLj_A_ee_matched_glj_highPT_lowLxyA ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+    genAs_toE:
+      1. pT > 30 GeV
+      2. lxy <= 150 cm
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    genAs_toE:
+      1. dR(A, LJ) < 0.4
+    egm_ljs:
+      1. gLj
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+    3. genAs_toE_matched_egmLj
+
+=== baseNoLj_A_ee_matched_1glj_highPT_lowLxyA ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+    genAs_toE:
+      1. pT > 30 GeV
+      2. lxy <= 150 cm
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    genAs_toE:
+      1. dR(A, LJ) < 0.4
+    egm_ljs:
+      1. 1gLj
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+    3. genAs_toE_matched_egmLj
+
+=== baseNoLj_A_ee_matched_2glj_highPT_lowLxyA ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+    genAs_toE:
+      1. pT > 30 GeV
+      2. lxy <= 150 cm
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    genAs_toE:
+      1. dR(A, LJ) < 0.4
+    egm_ljs:
+      1. 2gLj
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+    3. genAs_toE_matched_egmLj
+
+=== baseNoLj_A_ee_matched_eglj_highPT_lowLxyA ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+    genAs_toE:
+      1. pT > 30 GeV
+      2. lxy <= 150 cm
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    genAs_toE:
+      1. dR(A, LJ) < 0.4
+    egm_ljs:
+      1. egLj
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+    3. genAs_toE_matched_egmLj
+
+=== baseNoLj_A_mumu_highPtA ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+    genAs_toMu:
+      1. pT > 30 GeV
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+    3. genAs_toMu
+
+=== baseNoLj_A_mumu ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+    3. genAs_toMu
+
+=== baseNoLj_A_mumu_matched_lj ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    mu_ljs:
+      1. Mu >= 2
+    genAs_toMu:
+      1. dR(A, LJ) < 0.4
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+    3. genAs_toMu_matched_muLj
+
+=== baseNoLj_A_mumu_matched_lj_iso ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    genAs_toMu:
+      1. dR(A, LJ) < 0.4
+    mu_ljs:
+      1. Mu >= 2
+      2. mu_lj_iso < 0.1
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+    3. genAs_toMu_matched_muLj
+
+=== baseNoLj_A_mumu_matched_lj_iso_disp ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    genAs_toMu:
+      1. dR(A, LJ) < 0.4
+    mu_ljs:
+      1. Mu >= 2
+      2. mu_lj_iso < 0.1
+      3. displaced
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+    3. genAs_toMu_matched_muLj
+
+=== baseNoLj_A_mumu_matched_lj_highPT ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+    genAs_toMu:
+      1. pT > 30 GeV
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    mu_ljs:
+      1. Mu >= 2
+    genAs_toMu:
+      1. dR(A, LJ) < 0.4
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+    3. genAs_toMu_matched_muLj
+
+=== baseNoLj_A_mumu_matched_lj_highPT_iso ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+    genAs_toMu:
+      1. pT > 30 GeV
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    genAs_toMu:
+      1. dR(A, LJ) < 0.4
+    mu_ljs:
+      1. Mu >= 2
+      2. mu_lj_iso < 0.1
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+    3. genAs_toMu_matched_muLj
+
+=== baseNoLj_A_mumu_matched_lj_highPT_iso_disp ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+    genAs_toMu:
+      1. pT > 30 GeV
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    genAs_toMu:
+      1. dR(A, LJ) < 0.4
+    mu_ljs:
+      1. Mu >= 2
+      2. mu_lj_iso < 0.1
+      3. displaced
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+    3. genAs_toMu_matched_muLj
+
+=== baseNoLj_A_mumu_matched_pflj_highPT ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+    genAs_toMu:
+      1. pT > 30 GeV
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    genAs_toMu:
+      1. dR(A, LJ) < 0.4
+    mu_ljs:
+      1. Mu >= 2
+      2. pfMuLj
+      3. mu_lj_iso < 0.1
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+    3. genAs_toMu_matched_muLj
+
+=== baseNoLj_A_mumu_matched_dsalj_highPT ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+    genAs_toMu:
+      1. pT > 30 GeV
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    genAs_toMu:
+      1. dR(A, LJ) < 0.4
+    mu_ljs:
+      1. Mu >= 2
+      2. dsaMuLj
+      3. mu_lj_iso < 0.1
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+    3. genAs_toMu_matched_muLj
+
+=== baseNoLj_A_mumu_matched_pfDsalj_highPT ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+    genAs_toMu:
+      1. pT > 30 GeV
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    genAs_toMu:
+      1. dR(A, LJ) < 0.4
+    mu_ljs:
+      1. Mu >= 2
+      2. pf_dsa_muLj
+      3. mu_lj_iso < 0.1
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+    3. genAs_toMu_matched_muLj
+
+=== baseNoLj_A_mumu_highPtA_noPfMatch ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+    genAs_toMu:
+      1. pT > 30 GeV
+  Event cuts [evt_cuts]
+    1. PV filter
+    2. genAs_toMu
+
+=== baseNoLj_A_mumu_matched_lj_highPT_noPfMatch ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+    genAs_toMu:
+      1. pT > 30 GeV
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+      3. pT < 150 GeV
+    mu_ljs:
+      1. Mu >= 2
+    genAs_toMu:
+      1. dR(A, LJ) < 0.4
+  Event cuts [evt_cuts]
+    1. PV filter
+    2. genAs_toMu_matched_muLj
+
+=== baseNoLj_A_mumu_noPfMatch ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+  Event cuts [evt_cuts]
+    1. PV filter
+    2. genAs_toMu
+
+=== baseNoLj_A_mumu_matched_lj_noPfMatch ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+      3. pT < 150 GeV
+    mu_ljs:
+      1. Mu >= 2
+    genAs_toMu:
+      1. dR(A, LJ) < 0.4
+  Event cuts [evt_cuts]
+    1. PV filter
+    2. genAs_toMu_matched_muLj
+
+=== baseNoLj_A_mumu_matched_lj_noPfMatch_highLjPt ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+      3. pT < 650 GeV
+    mu_ljs:
+      1. Mu >= 2
+    genAs_toMu:
+      1. dR(A, LJ) < 0.4
+  Event cuts [evt_cuts]
+    1. PV filter
+    2. genAs_toMu_matched_muLj
+
+=== baseNoLj_No_Muon_Constraint ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+
+=== baseNoLj_Even_Muon_Charge ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    mu_ljs:
+      1. Mu >= 2
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+
+=== baseNoLj_Only_One_Muon ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    mu_ljs:
+      1. Mu == 1
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+
+=== baseNoLj_Only_Two_Muon ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    mu_ljs:
+      1. Mu == 2
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+
+=== baseNoLj_Only_Three_Muon ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    mu_ljs:
+      1. Mu == 3
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+
+=== baseNoLj_Four_Ormore_Muon ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    mu_ljs:
+      1. Mu >= 4
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+
+=== baseNoLj_Two_Ormore_Muon ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    mu_ljs:
+      1. Mu >= 2
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+
+=== baseNoLj_Even_Muon_Charge_Displacement ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    mu_ljs:
+      1. Mu >= 2
+      2. displaced
+    egm_ljs:
+      1. displaced
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+
+=== baseNoLj_Only_Two_Muon_Displacement ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    mu_ljs:
+      1. Mu == 2
+      2. displaced
+    egm_ljs:
+      1. displaced
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+
+=== baseNoLj_Two_Ormore_Muon_Displacement ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    mu_ljs:
+      1. Mu >= 2
+      2. displaced
+    egm_ljs:
+      1. displaced
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+
+=== baseNoLj_Two_Ormore_Muon_Displacement_EgmIso ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    mu_ljs:
+      1. Mu >= 2
+      2. displaced
+    egm_ljs:
+      1. displaced
+      2. egm_lj_iso < 0.2
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+
+=== baseNoLj_Two_Ormore_Muon_Displacement_MuIso ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    mu_ljs:
+      1. Mu >= 2
+      2. displaced
+      3. mu_lj_iso < 0.1
+    egm_ljs:
+      1. displaced
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+
+=== baseNoLj_Two_Ormore_Muon_Displacement_EgmIso_MuIso ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    mu_ljs:
+      1. Mu >= 2
+      2. displaced
+      3. mu_lj_iso < 0.1
+    egm_ljs:
+      1. displaced
+      2. egm_lj_iso < 0.2
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+
+=== data_control_region_1Lj ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    mu_ljs:
+      1. Mu >= 2
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+    3. pass flags
+    4. = 1 LJs
+
+=== data_control_region_1Lj_cosmic_veto ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+      5. |dxy| <= 40
+      6. |dz| <= 60
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    mu_ljs:
+      1. Mu >= 2
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+    3. pass flags
+    4. = 1 LJs
+    5. all cos_alpha(dsa, dsa) > -0.9
+
+=== data_control_region_1muLj ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    mu_ljs:
+      1. Mu >= 2
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+    3. pass flags
+    4. = 1 LJs
+    5. = 1 muLJs
+
+=== data_control_region_1muLj_cosmic_veto ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+      5. |dxy| <= 40
+      6. |dz| <= 60
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    mu_ljs:
+      1. Mu >= 2
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+    3. pass flags
+    4. = 1 LJs
+    5. = 1 muLJs
+    6. all cos_alpha(dsa, dsa) > -0.9
+
+=== data_control_region_1egmLj ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+    3. pass flags
+    4. = 1 LJs
+    5. = 1 egmLJs
+
+=== data_control_region_1egmLj_cosmic_veto ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+      5. |dxy| <= 40
+      6. |dz| <= 60
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+    3. pass flags
+    4. = 1 LJs
+    5. = 1 egmLJs
+    6. all cos_alpha(dsa, dsa) > -0.9
+
+=== data_control_region_1muLj_1egmLj ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    mu_ljs:
+      1. Mu >= 2
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+    3. pass flags
+    4. = 2 LJs
+    5. = 1 muLJs and = 1 egmLJs
+
+=== data_control_region_1muLj_1egmLj_cosmic_veto ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+      5. |dxy| <= 40
+      6. |dz| <= 60
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    mu_ljs:
+      1. Mu >= 2
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+    3. pass flags
+    4. = 2 LJs
+    5. = 1 muLJs and = 1 egmLJs
+    6. all cos_alpha(dsa, dsa) > -0.9
+
+=== data_control_region_2muLj ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    mu_ljs:
+      1. Mu >= 2
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+    3. pass flags
+    4. = 2 LJs
+    5. = 2 muLJs
+
+=== data_control_region_2muLj_cosmic_veto ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+      5. |dxy| <= 40
+      6. |dz| <= 60
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    mu_ljs:
+      1. Mu >= 2
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+    3. pass flags
+    4. = 2 LJs
+    5. = 2 muLJs
+    6. all cos_alpha(dsa, dsa) > -0.9
+
+=== 2mu2e_PhotonNumerator ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    mu_ljs:
+      1. Mu >= 2
+  Event cuts [evt_cuts]
+    1. pass triggers
+    2. PV filter
+    3. >=2 LJs
+    4. >=2 muons (pf or dsa) pT > 26 GeV
+    5. 2mu2e
+    6. Photon200
+
+=== 2mu2e_PhotonDenominator ===
+  Object cuts (before LJ reconstruction) [obj_cuts]
+    genMus:
+      1. status 1
+    genEs:
+      1. status 1
+    electrons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. MVANonIsoWPL
+    muons:
+      1. looseID
+      2. pT > 5 GeV
+      3. |eta| < 2.4
+    photons:
+      1. pT > 20 GeV
+      2. |eta| < 2.5
+      3. Custom Cutbased
+      4. pixelSeed
+      5. Photon DR Veto 0p025
+    dsaMuons:
+      1. pT > 10 GeV
+      2. |eta| < 2.4
+      3. displaced ID
+      4. all
+  LJ and post-LJ object cuts [postLj_obj_cuts]
+    ljs:
+      1. pT > 30 GeV
+      2. |eta| < 2.4
+    mu_ljs:
+      1. Mu >= 2
+  Event cuts [evt_cuts]
+    1. PV filter
+    2. 2mu2e
+    3. Photon200

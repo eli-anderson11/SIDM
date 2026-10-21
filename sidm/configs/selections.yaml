@@ -1890,12 +1890,11 @@ data_control_region_2muLj_cosmic_veto: &data_control_region_2muLj_cosmic_veto
 2mu2e_PhotonNumerator: &2mu2e_PhotonNumerator
     <<: *2mu2e
     evt_cuts:
-        - *evt_2mu2e           #Inherits the existing event cuts (evt_base + "2mu2e" + DoubleMu)
-        - "Photon200"          #Photon trigger
+        - *evt_2mu2e           # Inherits evt_base, "2mu2e", DoubleMu, >=2 LJs, >26pT
+        - "Photon200"          # The trigger cut applied ONLY to the numerator
 
 2mu2e_PhotonDenominator: &2mu2e_PhotonDenominator
-    <<: *base              
+    <<: *2mu2e                 # Changed from *base to *2mu2e to match numerator's foundation
     evt_cuts:                 
-        - *evt_pv_cuts
-        - "2mu2e"         
-        - "Photon200"         
+        - *evt_2mu2e           # Inherits the exact same cuts as the numerator (including LJs and pT)
+        # Notice "Photon200" is omitted here, making it the only difference
