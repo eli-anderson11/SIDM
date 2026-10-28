@@ -1908,3 +1908,23 @@ evt_2mu2e_base_notriggers: &evt_2mu2e_base_notriggers
         - *evt_2mu2e_base_notriggers
         - "Photon200"
         - "pass triggers"
+
+
+
+evt_2mu2e_base_only_26_GeV: &evt_2mu2e_base_only_26_GeV
+    - ">=2 muons (pf or dsa) pT > 26 GeV"
+
+
+2mu2e_PhotonDenominator_26: &2mu2e_PhotonDenominator_26
+    <<: *2mu2e
+    evt_cuts:
+        - *evt_2mu2e_base_only_26_GeV
+        - "Photon200"
+
+
+2mu2e_PhotonNumerator_26: &2mu2e_PhotonNumerator_26
+    <<: *2mu2e
+    evt_cuts:
+        - *evt_2mu2e_base_only_26_GeV
+        - "Photon200"
+        - "pass triggers"
