@@ -1912,7 +1912,7 @@ evt_2mu2e_base_notriggers: &evt_2mu2e_base_notriggers
 
 
 evt_2mu2e_base_only_26_GeV: &evt_2mu2e_base_only_26_GeV
-    - ">=2 muons (pf or dsa) pT > 26 GeV"
+    - ">=2 gen_muons pT > 26 GeV"
 
 
 2mu2e_PhotonDenominator_26: &2mu2e_PhotonDenominator_26

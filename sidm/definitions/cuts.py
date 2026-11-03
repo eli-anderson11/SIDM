@@ -245,6 +245,9 @@ evt_cut_defs = {
     ">=2 muons (pf or dsa) pT > 26 GeV": lambda objs: (
         ak.sum(objs["muons"].pt > 26, axis=-1) + ak.sum(objs["dsaMuons"].pt > 26, axis=-1) >= 2
     ),
+    ">=2 gen_muons pT > 26 GeV": lambda objs: (
+        ak.sum(objs["genMus"].pt > 26, axis=-1) >= 2
+    ),
     "Photon200": lambda objs: (objs["hlt"].Photon200),
     "PV filter": lambda objs: ak.flatten(objs["pvs"].npvsGood) >= 1,
     #"Cosmic veto": lambda objs: objs["cosmicveto"].result,
