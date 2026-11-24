@@ -1895,14 +1895,14 @@ evt_2mu2e_base_notriggers: &evt_2mu2e_base_notriggers
     - "2mu2e"
 
 # 2. Denominator: Base cuts + Photon200
-2mu2e_PhotonDenominator: &2mu2e_PhotonDenominator
+2mu2e_Reco_Denominator: &2mu2e_Reco_Denominator
     <<: *2mu2e
     evt_cuts:
         - *evt_2mu2e_base_notriggers
         - "Photon200"
 
 # 3. Numerator: Base cuts + Photon200 + pass triggers
-2mu2e_PhotonNumerator: &2mu2e_PhotonNumerator
+2mu2e_Reco_Numerator: &2mu2e_Reco_Numerator
     <<: *2mu2e
     evt_cuts:
         - *evt_2mu2e_base_notriggers
@@ -1915,14 +1915,14 @@ evt_2mu2e_base_only_26_GeV: &evt_2mu2e_base_only_26_GeV
     - ">=2 gen_muons pT > 26 GeV"
 
 
-2mu2e_PhotonDenominator_26: &2mu2e_PhotonDenominator_26
+2mu2e_Gen_Denominator: &2mu2e_Gen_Denominator
     <<: *2mu2e
     evt_cuts:
         - *evt_2mu2e_base_only_26_GeV
         - "Photon200"
 
 
-2mu2e_PhotonNumerator_26: &2mu2e_PhotonNumerator_26
+2mu2e_Gen_Numerator: &2mu2e_Gen_Numerator
     <<: *2mu2e
     evt_cuts:
         - *evt_2mu2e_base_only_26_GeV

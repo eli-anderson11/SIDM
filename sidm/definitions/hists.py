@@ -761,18 +761,18 @@ hist_defs = {
         ],
         evt_mask=lambda objs: ak.num(objs["mu_ljs"]) >= 2,
     ),
-    "all_muon_dR": h.Histogram(
+    "reco_muon_dR": h.Histogram(
         [
-            h.Axis(hist.axis.Regular(100, 0, 0.5, name="all_muon_dR", 
+            h.Axis(hist.axis.Regular(100, 0, 0.5, name="reco_muon_dR", 
                                      label=r"$\Delta R(\mu_0, \mu_1)$"),
                    lambda objs, mask: calc_event_muon_dR(objs, mask)),
         ],
         # Safely require at least 2 total muons
         evt_mask=lambda objs: (ak.num(objs["muons"]) + ak.num(objs["dsaMuons"])) > 1,
     ),
-    "all_muon_dR_LowRange": h.Histogram(
+    "reco_muon_dR_LowRange": h.Histogram(
         [
-            h.Axis(hist.axis.Regular(100, 0, 0.1, name="all_muon_dR_LowRange", 
+            h.Axis(hist.axis.Regular(100, 0, 0.1, name="reco_muon_dR_LowRange", 
                                      label=r"$\Delta R(\mu_0, \mu_1)$"),
                    lambda objs, mask: calc_event_muon_dR(objs, mask)),
         ],

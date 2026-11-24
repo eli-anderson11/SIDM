@@ -994,8 +994,8 @@
     "    \"baseNoLj_noTrigger\",\n",
     "    \"base_noMuPtCut\",\n",
     "    \"base\",\n",
-    "    \"2mu2e_PhotonNumerator\",\n",
-    "    \"2mu2e_PhotonDenominator\"\n",
+    "    \"2mu2e_Reco_Numerator\",\n",
+    "    \"2mu2e_Reco_Denominator\"\n",
     "]\n",
     "p = sidm_processor.SidmProcessor(\n",
     "    channels,\n",
@@ -1169,8 +1169,8 @@
     }
    ],
    "source": [
-    "num_ch = \"2mu2e_PhotonNumerator\"\n",
-    "denom_ch = \"2mu2e_PhotonDenominator\"\n",
+    "num_ch = \"2mu2e_Reco_Numerator\"\n",
+    "denom_ch = \"2mu2e_Reco_Denominator\"\n",
     "plot_name = \"all_muon0_pt_vs_all_muon1_pt\"\n",
     "\n",
     "for sample in samples:\n",
@@ -1205,14 +1205,14 @@
      "traceback": [
       "\u001b[0;31m---------------------------------------------------------------------------\u001b[0m",
       "\u001b[0;31mNameError\u001b[0m                                 Traceback (most recent call last)",
-      "Cell \u001b[0;32mIn[1], line 5\u001b[0m\n\u001b[1;32m      2\u001b[0m denom_ch \u001b[38;5;241m=\u001b[39m \u001b[38;5;124m\"\u001b[39m\u001b[38;5;124m2mu2e_PhotonDenominator\u001b[39m\u001b[38;5;124m\"\u001b[39m\n\u001b[1;32m      3\u001b[0m plot_name \u001b[38;5;241m=\u001b[39m \u001b[38;5;124m\"\u001b[39m\u001b[38;5;124mmuon_lj_dR\u001b[39m\u001b[38;5;124m\"\u001b[39m\n\u001b[0;32m----> 5\u001b[0m \u001b[38;5;28;01mfor\u001b[39;00m sample \u001b[38;5;129;01min\u001b[39;00m \u001b[43msamples\u001b[49m:\n\u001b[1;32m      6\u001b[0m     num \u001b[38;5;241m=\u001b[39m [out[sample][\u001b[38;5;124m\"\u001b[39m\u001b[38;5;124mhists\u001b[39m\u001b[38;5;124m\"\u001b[39m][plot_name][ num_ch, \u001b[38;5;28msum\u001b[39m,:]\n\u001b[1;32m      7\u001b[0m            ]\n\u001b[1;32m      8\u001b[0m     denom \u001b[38;5;241m=\u001b[39m [out[sample][\u001b[38;5;124m\"\u001b[39m\u001b[38;5;124mhists\u001b[39m\u001b[38;5;124m\"\u001b[39m][plot_name][denom_ch, \u001b[38;5;28msum\u001b[39m,:]\n\u001b[1;32m      9\u001b[0m              ]\n",
+      "Cell \u001b[0;32mIn[1], line 5\u001b[0m\n\u001b[1;32m      2\u001b[0m denom_ch \u001b[38;5;241m=\u001b[39m \u001b[38;5;124m\"\u001b[39m\u001b[38;5;124m2mu2e_Reco_Denominator\u001b[39m\u001b[38;5;124m\"\u001b[39m\n\u001b[1;32m      3\u001b[0m plot_name \u001b[38;5;241m=\u001b[39m \u001b[38;5;124m\"\u001b[39m\u001b[38;5;124mmuon_lj_dR\u001b[39m\u001b[38;5;124m\"\u001b[39m\n\u001b[0;32m----> 5\u001b[0m \u001b[38;5;28;01mfor\u001b[39;00m sample \u001b[38;5;129;01min\u001b[39;00m \u001b[43msamples\u001b[49m:\n\u001b[1;32m      6\u001b[0m     num \u001b[38;5;241m=\u001b[39m [out[sample][\u001b[38;5;124m\"\u001b[39m\u001b[38;5;124mhists\u001b[39m\u001b[38;5;124m\"\u001b[39m][plot_name][ num_ch, \u001b[38;5;28msum\u001b[39m,:]\n\u001b[1;32m      7\u001b[0m            ]\n\u001b[1;32m      8\u001b[0m     denom \u001b[38;5;241m=\u001b[39m [out[sample][\u001b[38;5;124m\"\u001b[39m\u001b[38;5;124mhists\u001b[39m\u001b[38;5;124m\"\u001b[39m][plot_name][denom_ch, \u001b[38;5;28msum\u001b[39m,:]\n\u001b[1;32m      9\u001b[0m              ]\n",
       "\u001b[0;31mNameError\u001b[0m: name 'samples' is not defined"
      ]
     }
    ],
    "source": [
-    "num_ch = \"2mu2e_PhotonNumerator\"\n",
-    "denom_ch = \"2mu2e_PhotonDenominator\"\n",
+    "num_ch = \"2mu2e_Reco_Numerator\"\n",
+    "denom_ch = \"2mu2e_Reco_Denominator\"\n",
     "plot_name = \"muon_lj_dR\"\n",
     "\n",
     "for sample in samples:\n",
