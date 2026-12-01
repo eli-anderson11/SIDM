@@ -772,7 +772,7 @@ hist_defs = {
     ),
     "reco_muon_dR_LowRange": h.Histogram(
         [
-            h.Axis(hist.axis.Regular(100, 0, 0.1, name="reco_muon_dR_LowRange", 
+            h.Axis(hist.axis.Regular(50, 0, 0.1, name="reco_muon_dR_LowRange", 
                                      label=r"$\Delta R(\mu_0, \mu_1)$"),
                    lambda objs, mask: calc_event_muon_dR(objs, mask)),
         ],
